@@ -252,7 +252,7 @@ export default defineConfig({
           {
             text: 'Оборудование',
             items: [
-              { text: 'Шлюзы', link: '/sls_dev' },
+              { text: 'Контроллеры', link: '/controllers' },
               { text: 'Обновление координатора', link: '/update_coordinator' },
               { text: 'KNX', link: '/knx' },
               { text: '1-wire', link: '/1wire' },
