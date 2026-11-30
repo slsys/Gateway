@@ -1,5 +1,7 @@
 # Поддерживаемое "железо":
 
+[Каталог контроллеров](./controllers.md)
+
 ## [SLS Hub](/devices/hub_base.md)
 
 ![SLSETH](/img/gw-eth.jpg)
