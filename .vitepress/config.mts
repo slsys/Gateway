@@ -30,6 +30,7 @@ export default defineConfig({
     // https://vitepress.dev/reference/default-theme-config
     nav: [
       { text: 'Домашняя', link: '/' },
+      { text: 'Контроллеры', link: '/controllers' },
       { text: 'Документация', link: '/basic' },
       { text: 'Команда', link: '/team' },
       //{ text: 'FAQ (вопросы и ответы)', link: '/faq' },
@@ -96,7 +97,7 @@ export default defineConfig({
       {
         text: 'Оборудование',
         items: [
-          { text: 'Шлюзы', link: '/sls_dev' },
+          { text: 'Контроллеры', link: '/controllers' },
           { text: 'Обновление координатора', link: '/update_coordinator' },
           { text: 'KNX', link: '/knx' },
           { text: '1-wire', link: '/1wire' },
