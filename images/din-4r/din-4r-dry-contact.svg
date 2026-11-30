@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+<title id="title">Сухой контакт на DIN 4R</title>
+<desc id="desc">Кнопка подключена между входом 1 и G питания.</desc>
+<defs><linearGradient id="case" x2="0%" y2="100%"><stop stop-color="#414d46"/><stop offset="1" stop-color="#26312a"/></linearGradient>
+<linearGradient id="block" x2="0%" y2="100%"><stop stop-color="#259452"/><stop offset="1" stop-color="#14693c"/></linearGradient>
+<linearGradient id="metal" x2="0%" y2="100%"><stop stop-color="#e4eae5"/><stop offset=".55" stop-color="#c6cec7"/><stop offset="1" stop-color="#929e96"/></linearGradient>
+<linearGradient id="probe"><stop stop-color="#86938d"/><stop offset=".42" stop-color="#e5ece7"/><stop offset="1" stop-color="#77857e"/></linearGradient></defs>
+<rect x="0.75" y="0.75" width="718.5" height="298.5" rx="15" fill="#fff" stroke="#cbd9d2" stroke-width="1.5"/>
+<g font-family="Arial, Segoe UI, sans-serif"><text x="24" y="33" font-size="21" fill="#24342f" font-weight="700" text-anchor="start">DIN 4R · Сухой контакт</text>
+<rect x="146" y="51" width="424" height="144" rx="8" fill="url(#case)" stroke="#233029" stroke-width="1.6"/>
+<rect x="151" y="57" width="414" height="62" rx="5" fill="#2e3631" stroke="#6b7b71" stroke-width="1.15"/>
+<path d="M151 87H565" stroke="#78867c" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="205" y="78" font-size="16" fill="#fff" font-weight="400" text-anchor="middle">DC Power</text>
+<rect x="161.5" y="90" width="36" height="25" rx="3" fill="#ac3738" stroke="none" stroke-width="1"/>
+<text x="179.5" y="110" font-size="20" fill="#fff" font-weight="400" text-anchor="middle">V+</text>
+<text x="230.5" y="110" font-size="20" fill="#fff" font-weight="400" text-anchor="middle">G</text>
+<path d="M256 60v56" stroke="#78867c" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="307" y="78" font-size="16" fill="#fff" font-weight="400" text-anchor="middle">CAN</text>
+<text x="281.5" y="110" font-size="20" fill="#fff" font-weight="400" text-anchor="middle">L</text>
+<text x="332.5" y="110" font-size="20" fill="#fff" font-weight="400" text-anchor="middle">H</text>
+<path d="M358 60v56" stroke="#78867c" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="460" y="78" font-size="16" fill="#fff" font-weight="400" text-anchor="middle">Digital inputs</text>
+<text x="383.5" y="110" font-size="20" fill="#fff" font-weight="400" text-anchor="middle">1</text>
+<text x="434.5" y="110" font-size="20" fill="#fff" font-weight="400" text-anchor="middle">2</text>
+<text x="485.5" y="110" font-size="20" fill="#fff" font-weight="400" text-anchor="middle">3</text>
+<text x="536.5" y="110" font-size="20" fill="#fff" font-weight="400" text-anchor="middle">4</text>
+<rect x="155.5" y="125" width="201" height="59" rx="5" fill="url(#block)" stroke="#194a2f" stroke-width="1.4"/>
+<rect x="160" y="180" width="192" height="7" rx="2" fill="#1d7444" stroke="#194a2f" stroke-width="1"/>
+<path d="M162 132h188" stroke="#4faa70" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="359.5" y="125" width="201" height="59" rx="5" fill="url(#block)" stroke="#194a2f" stroke-width="1.4"/>
+<rect x="364" y="180" width="192" height="7" rx="2" fill="#1d7444" stroke="#194a2f" stroke-width="1"/>
+<path d="M366 132h188" stroke="#4faa70" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="179.5" cy="155" r="15" fill="#112b1c" stroke="#09251a" stroke-width="1.8"/>
+<circle cx="179.5" cy="155" r="12.2" fill="url(#metal)" stroke="#668175" stroke-width="1.2"/>
+<g transform="rotate(35 179.5 155)"><path d="M171.5 155h16" stroke="#64736a" fill="none" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="230.5" cy="155" r="15" fill="#112b1c" stroke="#09251a" stroke-width="1.8"/>
+<circle cx="230.5" cy="155" r="12.2" fill="url(#metal)" stroke="#668175" stroke-width="1.2"/>
+<g transform="rotate(-24 230.5 155)"><path d="M222.5 155h16" stroke="#64736a" fill="none" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="281.5" cy="155" r="15" fill="#112b1c" stroke="#09251a" stroke-width="1.8"/>
+<circle cx="281.5" cy="155" r="12.2" fill="url(#metal)" stroke="#668175" stroke-width="1.2"/>
+<g transform="rotate(44 281.5 155)"><path d="M273.5 155h16" stroke="#64736a" fill="none" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="332.5" cy="155" r="15" fill="#112b1c" stroke="#09251a" stroke-width="1.8"/>
+<circle cx="332.5" cy="155" r="12.2" fill="url(#metal)" stroke="#668175" stroke-width="1.2"/>
+<g transform="rotate(-38 332.5 155)"><path d="M324.5 155h16" stroke="#64736a" fill="none" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="383.5" cy="155" r="15" fill="#112b1c" stroke="#09251a" stroke-width="1.8"/>
+<circle cx="383.5" cy="155" r="12.2" fill="url(#metal)" stroke="#668175" stroke-width="1.2"/>
+<g transform="rotate(26 383.5 155)"><path d="M375.5 155h16" stroke="#64736a" fill="none" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="434.5" cy="155" r="15" fill="#112b1c" stroke="#09251a" stroke-width="1.8"/>
+<circle cx="434.5" cy="155" r="12.2" fill="url(#metal)" stroke="#668175" stroke-width="1.2"/>
+<g transform="rotate(-30 434.5 155)"><path d="M426.5 155h16" stroke="#64736a" fill="none" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="485.5" cy="155" r="15" fill="#112b1c" stroke="#09251a" stroke-width="1.8"/>
+<circle cx="485.5" cy="155" r="12.2" fill="url(#metal)" stroke="#668175" stroke-width="1.2"/>
+<g transform="rotate(51 485.5 155)"><path d="M477.5 155h16" stroke="#64736a" fill="none" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="536.5" cy="155" r="15" fill="#112b1c" stroke="#09251a" stroke-width="1.8"/>
+<circle cx="536.5" cy="155" r="12.2" fill="url(#metal)" stroke="#668175" stroke-width="1.2"/>
+<g transform="rotate(-18 536.5 155)"><path d="M528.5 155h16" stroke="#64736a" fill="none" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="249" y="210" width="116" height="48" rx="9" fill="#3d5046" stroke="#2c4135" stroke-width="1.8"/>
+<rect x="258" y="218" width="98" height="32" rx="7" fill="#30443a" stroke="#6d8275" stroke-width="1"/>
+<circle cx="307" cy="234" r="21" fill="url(#metal)" stroke="#566b60" stroke-width="1.5"/>
+<circle cx="307" cy="234" r="15" fill="#277752" stroke="#164932" stroke-width="2"/>
+<circle cx="302" cy="229" r="3" fill="#4ca981" stroke="none" stroke-width="1"/>
+<text x="307" y="285" font-size="20" fill="#24342f" font-weight="600" text-anchor="middle">Кнопка</text>
+<path d="M230.5 155V203H249V234" stroke="#fff" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M230.5 155V203H249V234" stroke="#265b77" fill="none" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M383.5 155V203H365V234" stroke="#fff" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M383.5 155V203H365V234" stroke="#265b77" fill="none" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="230.5" cy="155" r="5.2" fill="#265b77" stroke="#fff" stroke-width="1.5"/>
+<circle cx="383.5" cy="155" r="5.2" fill="#265b77" stroke="#fff" stroke-width="1.5"/>
+<circle cx="249" cy="234" r="5.2" fill="#265b77" stroke="#fff" stroke-width="1.5"/>
+<circle cx="365" cy="234" r="5.2" fill="#265b77" stroke="#fff" stroke-width="1.5"/></g>
+</svg>

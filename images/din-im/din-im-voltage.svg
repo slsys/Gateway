@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="365" viewBox="0 0 720 365" role="img" aria-labelledby="title desc">
+<title id="title">DIN IM · Детекция напряжения</title>
+<desc id="desc">Плюс источника идёт на вход 1, минус на COM.</desc>
+<defs><linearGradient id="case" x2="0%" y2="100%"><stop stop-color="#414d46"/><stop offset="1" stop-color="#26312a"/></linearGradient>
+<linearGradient id="block" x2="0%" y2="100%"><stop stop-color="#259452"/><stop offset="1" stop-color="#14693c"/></linearGradient>
+<linearGradient id="metal" x2="0%" y2="100%"><stop stop-color="#e4eae5"/><stop offset=".55" stop-color="#c6cec7"/><stop offset="1" stop-color="#929e96"/></linearGradient>
+<linearGradient id="probe"><stop stop-color="#86938d"/><stop offset=".42" stop-color="#e5ece7"/><stop offset="1" stop-color="#77857e"/></linearGradient></defs>
+<rect x="0.75" y="0.75" width="718.5" height="363.5" rx="15" fill="#fff" stroke="#cbd9d2" stroke-width="1.5"/>
+<g font-family="Arial, Segoe UI, sans-serif"><text x="24" y="34" font-size="21" fill="#24342f" font-weight="700" text-anchor="start">DIN IM · Детекция напряжения</text>
+<rect x="71" y="68" width="224" height="144" rx="8" fill="url(#case)" stroke="#233029" stroke-width="1.6"/>
+<rect x="76" y="138" width="214" height="62" rx="5" fill="#2e3631" stroke="#6b7b71" stroke-width="1.15"/>
+<path d="M76 168H290" stroke="#78867c" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="183" y="159" font-size="16" fill="#fff" font-weight="400" text-anchor="middle">Digital inputs</text>
+<text x="105" y="191" font-size="20" fill="#fff" font-weight="400" text-anchor="middle">1</text>
+<text x="157" y="191" font-size="20" fill="#fff" font-weight="400" text-anchor="middle">2</text>
+<text x="209" y="191" font-size="20" fill="#fff" font-weight="400" text-anchor="middle">3</text>
+<text x="261" y="191" font-size="20" fill="#fff" font-weight="400" text-anchor="middle">4</text>
+<rect x="80.5" y="78" width="205" height="59" rx="5" fill="url(#block)" stroke="#194a2f" stroke-width="1.4"/>
+<rect x="85" y="133" width="196" height="7" rx="2" fill="#1d7444" stroke="#194a2f" stroke-width="1"/>
+<path d="M87 85h192" stroke="#4faa70" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="105" cy="108" r="15" fill="#112b1c" stroke="#09251a" stroke-width="1.8"/>
+<circle cx="105" cy="108" r="12.2" fill="url(#metal)" stroke="#668175" stroke-width="1.2"/>
+<g transform="rotate(35 105 108)"><path d="M97 108h16" stroke="#64736a" fill="none" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="157" cy="108" r="15" fill="#112b1c" stroke="#09251a" stroke-width="1.8"/>
+<circle cx="157" cy="108" r="12.2" fill="url(#metal)" stroke="#668175" stroke-width="1.2"/>
+<g transform="rotate(-24 157 108)"><path d="M149 108h16" stroke="#64736a" fill="none" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="209" cy="108" r="15" fill="#112b1c" stroke="#09251a" stroke-width="1.8"/>
+<circle cx="209" cy="108" r="12.2" fill="url(#metal)" stroke="#668175" stroke-width="1.2"/>
+<g transform="rotate(44 209 108)"><path d="M201 108h16" stroke="#64736a" fill="none" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="261" cy="108" r="15" fill="#112b1c" stroke="#09251a" stroke-width="1.8"/>
+<circle cx="261" cy="108" r="12.2" fill="url(#metal)" stroke="#668175" stroke-width="1.2"/>
+<g transform="rotate(-38 261 108)"><path d="M253 108h16" stroke="#64736a" fill="none" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="500" y="68" width="120" height="144" rx="8" fill="url(#case)" stroke="#233029" stroke-width="1.6"/>
+<rect x="505" y="74" width="110" height="62" rx="5" fill="#2e3631" stroke="#6b7b71" stroke-width="1.15"/>
+<path d="M505 104H615" stroke="#78867c" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="560" y="95" font-size="16" fill="#fff" font-weight="400" text-anchor="middle">DI</text>
+<text x="534" y="127" font-size="20" fill="#fff" font-weight="400" text-anchor="middle">iG</text>
+<text x="586" y="127" font-size="17" fill="#fff" font-weight="400" text-anchor="middle">COM</text>
+<rect x="509.5" y="142" width="101" height="59" rx="5" fill="url(#block)" stroke="#194a2f" stroke-width="1.4"/>
+<rect x="514" y="197" width="92" height="7" rx="2" fill="#1d7444" stroke="#194a2f" stroke-width="1"/>
+<path d="M516 149h88" stroke="#4faa70" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="534" cy="172" r="15" fill="#112b1c" stroke="#09251a" stroke-width="1.8"/>
+<circle cx="534" cy="172" r="12.2" fill="url(#metal)" stroke="#668175" stroke-width="1.2"/>
+<g transform="rotate(35 534 172)"><path d="M526 172h16" stroke="#64736a" fill="none" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="586" cy="172" r="15" fill="#112b1c" stroke="#09251a" stroke-width="1.8"/>
+<circle cx="586" cy="172" r="12.2" fill="url(#metal)" stroke="#668175" stroke-width="1.2"/>
+<g transform="rotate(-24 586 172)"><path d="M578 172h16" stroke="#64736a" fill="none" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="248" y="224" width="224" height="107" rx="10" fill="#45594d" stroke="#233d32" stroke-width="1.7"/>
+<rect x="255" y="231" width="210" height="56" rx="6" fill="#273b32" stroke="#718478" stroke-width="1"/>
+<text x="360" y="257" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">Источник сигнала</text>
+<text x="360" y="276" font-size="15" fill="#e7f0e9" font-weight="600" text-anchor="middle">24 В DC</text>
+<rect x="290" y="308" width="28" height="20" rx="4" fill="#216849" stroke="none" stroke-width="1"/>
+<text x="304" y="303" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">+</text>
+<rect x="402" y="308" width="28" height="20" rx="4" fill="#216849" stroke="none" stroke-width="1"/>
+<text x="416" y="303" font-size="18" fill="#fff" font-weight="700" text-anchor="middle">−</text>
+<path d="M105 108V53H36V337H304V323" stroke="#fff" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M105 108V53H36V337H304V323" stroke="#a53934" fill="none" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M586 172V337H416V323" stroke="#fff" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M586 172V337H416V323" stroke="#265b77" fill="none" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="105" cy="108" r="5.2" fill="#a53934" stroke="#fff" stroke-width="1.5"/>
+<circle cx="304" cy="323" r="5.2" fill="#a53934" stroke="#fff" stroke-width="1.5"/>
+<circle cx="586" cy="172" r="5.2" fill="#265b77" stroke="#fff" stroke-width="1.5"/>
+<circle cx="416" cy="323" r="5.2" fill="#265b77" stroke="#fff" stroke-width="1.5"/></g>
+</svg>

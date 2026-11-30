@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="499" viewBox="0 0 760 499" role="img" aria-labelledby="title description">
+<title id="title">Джамперы аналоговых входов DIN PLC Max</title>
+<desc id="description">Четыре трёхконтактных разъёма AI1–AI4 находятся над аналоговой колодкой. Без джампера измеряется напряжение до 10 В. Позиция I соединяет левый контакт со средним для измерения тока до 20 мА. Позиция R соединяет средний контакт с правым для измерения сопротивления.</desc>
+<defs><linearGradient id="case-plastic" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#404744"/><stop offset="32%" stop-color="#303633"/><stop offset="100%" stop-color="#242a27"/></linearGradient>
+<linearGradient id="face-bevel" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#666e68"/><stop offset="17%" stop-color="#414944"/><stop offset="88%" stop-color="#343b37"/><stop offset="100%" stop-color="#2b312e"/></linearGradient>
+<linearGradient id="face-plate" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#2a2d2c"/><stop offset="100%" stop-color="#232625"/></linearGradient>
+<linearGradient id="terminal-plastic" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#28975b"/><stop offset="40%" stop-color="#1f854a"/><stop offset="100%" stop-color="#146b3b"/></linearGradient>
+<linearGradient id="terminal-seat" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#0d2518"/><stop offset="100%" stop-color="#214935"/></linearGradient>
+<linearGradient id="screw-metal" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#dfe6e0"/><stop offset="51%" stop-color="#c4cdc5"/><stop offset="100%" stop-color="#a3aea5"/></linearGradient>
+<linearGradient id="indicator-lens" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#e1e9df"/><stop offset="100%" stop-color="#adbab1"/></linearGradient><linearGradient id="pcb" x2="0%" y2="100%"><stop stop-color="#3b4943"/><stop offset="1" stop-color="#262f2b"/></linearGradient>
+<linearGradient id="probe-metal"><stop stop-color="#858f8b"/><stop offset=".40" stop-color="#e4eae7"/><stop offset=".66" stop-color="#becbc5"/><stop offset="1" stop-color="#7e8a84"/></linearGradient></defs>
+<rect x="0.75" y="0.75" width="758.5" height="497.5" rx="14" fill="#fff" stroke="#ccd9d3" stroke-width="1"/>
+<g font-family="Arial, Liberation Sans, sans-serif"><rect x="20" y="20" width="720" height="264" rx="10" fill="url(#pcb)" stroke="#52635a" stroke-width="1"/>
+<text x="110" y="57" fill="#fff" font-size="22" font-weight="700" text-anchor="middle">AI1</text>
+<text x="80" y="84" fill="#e1f2e8" font-size="17" font-weight="700" text-anchor="middle">I</text>
+<text x="140" y="84" fill="#e1f2e8" font-size="17" font-weight="700" text-anchor="middle">R</text>
+<g transform="translate(110 110) scale(0.91)"><rect x="-50" y="-12" width="100" height="33" rx="6" fill="#202d27" stroke="#56675e" stroke-width="1.3"/>
+<rect x="-36.5" y="-7.5" width="13" height="17" rx="2" fill="#ab8d45" stroke="#715f34" stroke-width="1"/>
+<rect x="-34" y="-7.5" width="8" height="8" rx="1.4" fill="#edcd77" stroke="none" stroke-width="1"/>
+<rect x="-6.5" y="-7.5" width="13" height="17" rx="2" fill="#ab8d45" stroke="#715f34" stroke-width="1"/>
+<rect x="-4" y="-7.5" width="8" height="8" rx="1.4" fill="#edcd77" stroke="none" stroke-width="1"/>
+<rect x="23.5" y="-7.5" width="13" height="17" rx="2" fill="#ab8d45" stroke="#715f34" stroke-width="1"/>
+<rect x="26" y="-7.5" width="8" height="8" rx="1.4" fill="#edcd77" stroke="none" stroke-width="1"/></g>
+<text x="245" y="57" fill="#fff" font-size="22" font-weight="700" text-anchor="middle">AI2</text>
+<text x="215" y="84" fill="#e1f2e8" font-size="17" font-weight="700" text-anchor="middle">I</text>
+<text x="275" y="84" fill="#e1f2e8" font-size="17" font-weight="700" text-anchor="middle">R</text>
+<g transform="translate(245 110) scale(0.91)"><rect x="-50" y="-12" width="100" height="33" rx="6" fill="#202d27" stroke="#56675e" stroke-width="1.3"/>
+<rect x="-36.5" y="-7.5" width="13" height="17" rx="2" fill="#ab8d45" stroke="#715f34" stroke-width="1"/>
+<rect x="-34" y="-7.5" width="8" height="8" rx="1.4" fill="#edcd77" stroke="none" stroke-width="1"/>
+<rect x="-6.5" y="-7.5" width="13" height="17" rx="2" fill="#ab8d45" stroke="#715f34" stroke-width="1"/>
+<rect x="-4" y="-7.5" width="8" height="8" rx="1.4" fill="#edcd77" stroke="none" stroke-width="1"/>
+<rect x="23.5" y="-7.5" width="13" height="17" rx="2" fill="#ab8d45" stroke="#715f34" stroke-width="1"/>
+<rect x="26" y="-7.5" width="8" height="8" rx="1.4" fill="#edcd77" stroke="none" stroke-width="1"/></g>
+<text x="380" y="57" fill="#fff" font-size="22" font-weight="700" text-anchor="middle">AI3</text>
+<text x="350" y="84" fill="#e1f2e8" font-size="17" font-weight="700" text-anchor="middle">I</text>
+<text x="410" y="84" fill="#e1f2e8" font-size="17" font-weight="700" text-anchor="middle">R</text>
+<g transform="translate(380 110) scale(0.91)"><rect x="-50" y="-12" width="100" height="33" rx="6" fill="#202d27" stroke="#56675e" stroke-width="1.3"/>
+<rect x="-36.5" y="-7.5" width="13" height="17" rx="2" fill="#ab8d45" stroke="#715f34" stroke-width="1"/>
+<rect x="-34" y="-7.5" width="8" height="8" rx="1.4" fill="#edcd77" stroke="none" stroke-width="1"/>
+<rect x="-6.5" y="-7.5" width="13" height="17" rx="2" fill="#ab8d45" stroke="#715f34" stroke-width="1"/>
+<rect x="-4" y="-7.5" width="8" height="8" rx="1.4" fill="#edcd77" stroke="none" stroke-width="1"/>
+<rect x="23.5" y="-7.5" width="13" height="17" rx="2" fill="#ab8d45" stroke="#715f34" stroke-width="1"/>
+<rect x="26" y="-7.5" width="8" height="8" rx="1.4" fill="#edcd77" stroke="none" stroke-width="1"/></g>
+<text x="515" y="57" fill="#fff" font-size="22" font-weight="700" text-anchor="middle">AI4</text>
+<text x="485" y="84" fill="#e1f2e8" font-size="17" font-weight="700" text-anchor="middle">I</text>
+<text x="545" y="84" fill="#e1f2e8" font-size="17" font-weight="700" text-anchor="middle">R</text>
+<g transform="translate(515 110) scale(0.91)"><rect x="-50" y="-12" width="100" height="33" rx="6" fill="#202d27" stroke="#56675e" stroke-width="1.3"/>
+<rect x="-36.5" y="-7.5" width="13" height="17" rx="2" fill="#ab8d45" stroke="#715f34" stroke-width="1"/>
+<rect x="-34" y="-7.5" width="8" height="8" rx="1.4" fill="#edcd77" stroke="none" stroke-width="1"/>
+<rect x="-6.5" y="-7.5" width="13" height="17" rx="2" fill="#ab8d45" stroke="#715f34" stroke-width="1"/>
+<rect x="-4" y="-7.5" width="8" height="8" rx="1.4" fill="#edcd77" stroke="none" stroke-width="1"/>
+<rect x="23.5" y="-7.5" width="13" height="17" rx="2" fill="#ab8d45" stroke="#715f34" stroke-width="1"/>
+<rect x="26" y="-7.5" width="8" height="8" rx="1.4" fill="#edcd77" stroke="none" stroke-width="1"/></g>
+<g><rect x="42.5" y="142" width="675" height="104" rx="2.2" fill="url(#terminal-plastic)" stroke="#15472d" stroke-width="1.6"/>
+<path d="M44.5 144H715.5" fill="none" stroke="#84bd86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M52.5 154H167.5V208h-12v13h12V235H52.5V221h12v-13h-12Z" fill="#113322" stroke="#225635" stroke-width="1.9"/>
+<path d="M54.5 210h8v9h-8" fill="none" stroke="#66b878" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M165.5 210h-8v9h8" fill="none" stroke="#66b878" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="93" y="174" width="34" height="31" rx="2" fill="#245437" stroke="#3d704b" stroke-width="1.4"/>
+<rect x="104.5" y="183" width="11" height="11" rx="1.4" fill="#c4c9b7" stroke="#297f4b" stroke-width="1.4"/>
+<text x="110" y="270" fill="#f0f4ed" font-size="17" font-weight="700" text-anchor="middle">AIN1</text>
+<path d="M187.5 154H302.5V208h-12v13h12V235H187.5V221h12v-13h-12Z" fill="#113322" stroke="#225635" stroke-width="1.9"/>
+<path d="M189.5 210h8v9h-8" fill="none" stroke="#66b878" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300.5 210h-8v9h8" fill="none" stroke="#66b878" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="228" y="174" width="34" height="31" rx="2" fill="#245437" stroke="#3d704b" stroke-width="1.4"/>
+<rect x="239.5" y="183" width="11" height="11" rx="1.4" fill="#c4c9b7" stroke="#297f4b" stroke-width="1.4"/>
+<text x="245" y="270" fill="#f0f4ed" font-size="17" font-weight="700" text-anchor="middle">AIN2</text>
+<path d="M322.5 154H437.5V208h-12v13h12V235H322.5V221h12v-13h-12Z" fill="#113322" stroke="#225635" stroke-width="1.9"/>
+<path d="M324.5 210h8v9h-8" fill="none" stroke="#66b878" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M435.5 210h-8v9h8" fill="none" stroke="#66b878" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="363" y="174" width="34" height="31" rx="2" fill="#245437" stroke="#3d704b" stroke-width="1.4"/>
+<rect x="374.5" y="183" width="11" height="11" rx="1.4" fill="#c4c9b7" stroke="#297f4b" stroke-width="1.4"/>
+<text x="380" y="270" fill="#f0f4ed" font-size="17" font-weight="700" text-anchor="middle">AIN3</text>
+<path d="M457.5 154H572.5V208h-12v13h12V235H457.5V221h12v-13h-12Z" fill="#113322" stroke="#225635" stroke-width="1.9"/>
+<path d="M459.5 210h8v9h-8" fill="none" stroke="#66b878" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M570.5 210h-8v9h8" fill="none" stroke="#66b878" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="498" y="174" width="34" height="31" rx="2" fill="#245437" stroke="#3d704b" stroke-width="1.4"/>
+<rect x="509.5" y="183" width="11" height="11" rx="1.4" fill="#c4c9b7" stroke="#297f4b" stroke-width="1.4"/>
+<text x="515" y="270" fill="#f0f4ed" font-size="17" font-weight="700" text-anchor="middle">AIN4</text>
+<path d="M592.5 154H707.5V208h-12v13h12V235H592.5V221h12v-13h-12Z" fill="#113322" stroke="#225635" stroke-width="1.9"/>
+<path d="M594.5 210h8v9h-8" fill="none" stroke="#66b878" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M705.5 210h-8v9h8" fill="none" stroke="#66b878" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="633" y="174" width="34" height="31" rx="2" fill="#245437" stroke="#3d704b" stroke-width="1.4"/>
+<rect x="644.5" y="183" width="11" height="11" rx="1.4" fill="#c4c9b7" stroke="#297f4b" stroke-width="1.4"/>
+<text x="650" y="270" fill="#f0f4ed" font-size="17" font-weight="700" text-anchor="middle">GND</text></g>
+<text x="20" y="319" fill="#253530" font-size="22" font-weight="700" text-anchor="start">Положения джампера</text>
+<rect x="20" y="333" width="234" height="146" rx="9" fill="#f5f8f5" stroke="#afc0b7" stroke-width="1"/>
+<text x="137" y="362" fill="#253530" font-size="21" font-weight="700" text-anchor="middle">Без джампера</text>
+<text x="107" y="391" fill="#17764f" font-size="17" font-weight="700" text-anchor="middle">I</text>
+<text x="167" y="391" fill="#17764f" font-size="17" font-weight="700" text-anchor="middle">R</text>
+<g transform="translate(137 413) scale(1)"><rect x="-50" y="-12" width="100" height="33" rx="6" fill="#202d27" stroke="#56675e" stroke-width="1.3"/>
+<rect x="-36.5" y="-7.5" width="13" height="17" rx="2" fill="#ab8d45" stroke="#715f34" stroke-width="1"/>
+<rect x="-34" y="-7.5" width="8" height="8" rx="1.4" fill="#edcd77" stroke="none" stroke-width="1"/>
+<rect x="-6.5" y="-7.5" width="13" height="17" rx="2" fill="#ab8d45" stroke="#715f34" stroke-width="1"/>
+<rect x="-4" y="-7.5" width="8" height="8" rx="1.4" fill="#edcd77" stroke="none" stroke-width="1"/>
+<rect x="23.5" y="-7.5" width="13" height="17" rx="2" fill="#ab8d45" stroke="#715f34" stroke-width="1"/>
+<rect x="26" y="-7.5" width="8" height="8" rx="1.4" fill="#edcd77" stroke="none" stroke-width="1"/></g>
+<text x="137" y="463" fill="#253530" font-size="18" font-weight="400" text-anchor="middle">Напряжение до 10 В</text>
+<rect x="263" y="333" width="234" height="146" rx="9" fill="#f5f8f5" stroke="#afc0b7" stroke-width="1"/>
+<text x="380" y="362" fill="#253530" font-size="21" font-weight="700" text-anchor="middle">Позиция I</text>
+<text x="350" y="391" fill="#17764f" font-size="17" font-weight="700" text-anchor="middle">I</text>
+<text x="410" y="391" fill="#17764f" font-size="17" font-weight="700" text-anchor="middle">R</text>
+<g transform="translate(380 413) scale(1)"><rect x="-50" y="-12" width="100" height="33" rx="6" fill="#202d27" stroke="#56675e" stroke-width="1.3"/>
+<rect x="-36.5" y="-7.5" width="13" height="17" rx="2" fill="#ab8d45" stroke="#715f34" stroke-width="1"/>
+<rect x="-34" y="-7.5" width="8" height="8" rx="1.4" fill="#edcd77" stroke="none" stroke-width="1"/>
+<rect x="-6.5" y="-7.5" width="13" height="17" rx="2" fill="#ab8d45" stroke="#715f34" stroke-width="1"/>
+<rect x="-4" y="-7.5" width="8" height="8" rx="1.4" fill="#edcd77" stroke="none" stroke-width="1"/>
+<rect x="23.5" y="-7.5" width="13" height="17" rx="2" fill="#ab8d45" stroke="#715f34" stroke-width="1"/>
+<rect x="26" y="-7.5" width="8" height="8" rx="1.4" fill="#edcd77" stroke="none" stroke-width="1"/>
+<rect x="-43" y="-14" width="56" height="35" rx="5" fill="#33453e" stroke="#a0c1b1" stroke-width="1.8"/>
+<path d="M-37 -8H7" fill="none" stroke="#80958a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="380" y="463" fill="#253530" font-size="18" font-weight="400" text-anchor="middle">Ток до 20 мА</text>
+<rect x="506" y="333" width="234" height="146" rx="9" fill="#f5f8f5" stroke="#afc0b7" stroke-width="1"/>
+<text x="623" y="362" fill="#253530" font-size="21" font-weight="700" text-anchor="middle">Позиция R</text>
+<text x="593" y="391" fill="#17764f" font-size="17" font-weight="700" text-anchor="middle">I</text>
+<text x="653" y="391" fill="#17764f" font-size="17" font-weight="700" text-anchor="middle">R</text>
+<g transform="translate(623 413) scale(1)"><rect x="-50" y="-12" width="100" height="33" rx="6" fill="#202d27" stroke="#56675e" stroke-width="1.3"/>
+<rect x="-36.5" y="-7.5" width="13" height="17" rx="2" fill="#ab8d45" stroke="#715f34" stroke-width="1"/>
+<rect x="-34" y="-7.5" width="8" height="8" rx="1.4" fill="#edcd77" stroke="none" stroke-width="1"/>
+<rect x="-6.5" y="-7.5" width="13" height="17" rx="2" fill="#ab8d45" stroke="#715f34" stroke-width="1"/>
+<rect x="-4" y="-7.5" width="8" height="8" rx="1.4" fill="#edcd77" stroke="none" stroke-width="1"/>
+<rect x="23.5" y="-7.5" width="13" height="17" rx="2" fill="#ab8d45" stroke="#715f34" stroke-width="1"/>
+<rect x="26" y="-7.5" width="8" height="8" rx="1.4" fill="#edcd77" stroke="none" stroke-width="1"/>
+<rect x="-13" y="-14" width="56" height="35" rx="5" fill="#33453e" stroke="#a0c1b1" stroke-width="1.8"/>
+<path d="M-7 -8H37" fill="none" stroke="#80958a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="623" y="463" fill="#253530" font-size="18" font-weight="400" text-anchor="middle">Сопротивление</text></g>
+</svg>

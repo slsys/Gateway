@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="340" viewBox="0 0 896 340" role="img" aria-labelledby="title desc">
+  <title id="title">Клеммы DIN PLC и DIN PLC Max</title>
+  <desc id="desc">Верхний ряд обеих моделей содержит шесть выходов с клеммами NO, C, NC. На DIN PLC в нижнем ряду две группы цифровых входов с iG и COM. На DIN PLC Max присутствуют также аналоговые входы и RS-485, у дискретных входов одна пара iG и COM.</desc>
+  <rect x="0.5" y="0.5" width="895" height="339" rx="12" fill="#fff" stroke="#d9e3eb"/>
+  <g font-family="Arial, Segoe UI, sans-serif">
+    <text x="28" y="30" font-size="19" font-weight="700" fill="#172c3e" text-anchor="start">Верхний ряд · обе модели</text>
+    <text x="92.00005" y="58" font-size="14" font-weight="700" fill="#172c3e" text-anchor="middle">K1</text>
+    <rect x="28" y="68" width="128.0001" height="35" rx="5" fill="#f1f6f8" stroke="#92a9b6"/>
+    <path d="M70.66669999999999 69 V102" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M113.3334 69 V102" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="49.333349999999996" y="91" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">NO</text>
+    <text x="92.00005" y="91" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">C</text>
+    <text x="134.66674999999998" y="91" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">NC</text>
+    <text x="232.00005" y="58" font-size="14" font-weight="700" fill="#172c3e" text-anchor="middle">K2</text>
+    <rect x="168" y="68" width="128.0001" height="35" rx="5" fill="#f1f6f8" stroke="#92a9b6"/>
+    <path d="M210.6667 69 V102" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M253.33339999999998 69 V102" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="189.33335" y="91" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">NO</text>
+    <text x="232.00005" y="91" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">C</text>
+    <text x="274.66675" y="91" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">NC</text>
+    <text x="372.00005" y="58" font-size="14" font-weight="700" fill="#172c3e" text-anchor="middle">K3</text>
+    <rect x="308" y="68" width="128.0001" height="35" rx="5" fill="#f1f6f8" stroke="#92a9b6"/>
+    <path d="M350.6667 69 V102" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M393.3334 69 V102" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="329.33335" y="91" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">NO</text>
+    <text x="372.00005" y="91" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">C</text>
+    <text x="414.66675" y="91" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">NC</text>
+    <text x="512.00005" y="58" font-size="14" font-weight="700" fill="#172c3e" text-anchor="middle">K4</text>
+    <rect x="448" y="68" width="128.0001" height="35" rx="5" fill="#f1f6f8" stroke="#92a9b6"/>
+    <path d="M490.6667 69 V102" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M533.3334 69 V102" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="469.33335" y="91" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">NO</text>
+    <text x="512.00005" y="91" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">C</text>
+    <text x="554.66675" y="91" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">NC</text>
+    <text x="652.00005" y="58" font-size="14" font-weight="700" fill="#172c3e" text-anchor="middle">K5</text>
+    <rect x="588" y="68" width="128.0001" height="35" rx="5" fill="#f1f6f8" stroke="#92a9b6"/>
+    <path d="M630.6667 69 V102" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M673.3334 69 V102" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="609.33335" y="91" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">NO</text>
+    <text x="652.00005" y="91" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">C</text>
+    <text x="694.66675" y="91" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">NC</text>
+    <text x="792.00005" y="58" font-size="14" font-weight="700" fill="#172c3e" text-anchor="middle">K6</text>
+    <rect x="728" y="68" width="128.0001" height="35" rx="5" fill="#f1f6f8" stroke="#92a9b6"/>
+    <path d="M770.6667 69 V102" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M813.3334 69 V102" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="749.33335" y="91" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">NO</text>
+    <text x="792.00005" y="91" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">C</text>
+    <text x="834.66675" y="91" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">NC</text>
+    <path d="M28 120 H868" fill="none" stroke="#dbe4eb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="28" y="144" font-size="19" font-weight="700" fill="#172c3e" text-anchor="start">Нижний ряд · DIN PLC</text>
+    <text x="60" y="167" font-size="14" font-weight="700" fill="#172c3e" text-anchor="middle">DC Power</text>
+    <rect x="28" y="177" width="64" height="35" rx="5" fill="#fff1ef" stroke="#bb7e73"/>
+    <path d="M60 178 V211" fill="none" stroke="#bb7e73" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="44" y="200" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">V+</text>
+    <text x="76" y="200" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">G</text>
+    <text x="136" y="167" font-size="14" font-weight="700" fill="#172c3e" text-anchor="middle">CAN</text>
+    <rect x="104" y="177" width="64" height="35" rx="5" fill="#edf5fd" stroke="#759bbf"/>
+    <path d="M136 178 V211" fill="none" stroke="#759bbf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="120" y="200" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">L</text>
+    <text x="152" y="200" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">H</text>
+    <text x="228" y="167" font-size="14" font-weight="700" fill="#172c3e" text-anchor="middle">1-Wire</text>
+    <rect x="180" y="177" width="96" height="35" rx="5" fill="#eaf8f3" stroke="#6ba898"/>
+    <path d="M212 178 V211" fill="none" stroke="#6ba898" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M244 178 V211" fill="none" stroke="#6ba898" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="196" y="200" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">G</text>
+    <text x="228" y="200" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">1W</text>
+    <text x="260" y="200" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">5V</text>
+    <text x="556" y="167" font-size="14" font-weight="700" fill="#172c3e" text-anchor="middle">Digital inputs 1–4</text>
+    <rect x="460" y="177" width="192" height="35" rx="5" fill="#f1f6f8" stroke="#92a9b6"/>
+    <path d="M492 178 V211" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M524 178 V211" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M556 178 V211" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M588 178 V211" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M620 178 V211" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="476" y="200" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">In1</text>
+    <text x="508" y="200" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">In2</text>
+    <text x="540" y="200" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">In3</text>
+    <text x="572" y="200" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">In4</text>
+    <text x="604" y="200" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">iG</text>
+    <text x="636" y="200" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">COM</text>
+    <text x="760" y="167" font-size="14" font-weight="700" fill="#172c3e" text-anchor="middle">Digital inputs 5–8</text>
+    <rect x="664" y="177" width="192" height="35" rx="5" fill="#f1f6f8" stroke="#92a9b6"/>
+    <path d="M696 178 V211" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M728 178 V211" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M760 178 V211" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M792 178 V211" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M824 178 V211" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="680" y="200" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">In5</text>
+    <text x="712" y="200" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">In6</text>
+    <text x="744" y="200" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">In7</text>
+    <text x="776" y="200" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">In8</text>
+    <text x="808" y="200" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">iG</text>
+    <text x="840" y="200" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">COM</text>
+    <path d="M28 226 H868" fill="none" stroke="#dbe4eb" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="28" y="250" font-size="19" font-weight="700" fill="#172c3e" text-anchor="start">Нижний ряд · DIN PLC Max</text>
+    <text x="60" y="273" font-size="14" font-weight="700" fill="#172c3e" text-anchor="middle">DC Power</text>
+    <rect x="28" y="283" width="64" height="35" rx="5" fill="#fff1ef" stroke="#bb7e73"/>
+    <path d="M60 284 V317" fill="none" stroke="#bb7e73" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="44" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">V+</text>
+    <text x="76" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">G</text>
+    <text x="136" y="273" font-size="14" font-weight="700" fill="#172c3e" text-anchor="middle">CAN</text>
+    <rect x="104" y="283" width="64" height="35" rx="5" fill="#edf5fd" stroke="#759bbf"/>
+    <path d="M136 284 V317" fill="none" stroke="#759bbf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="120" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">L</text>
+    <text x="152" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">H</text>
+    <text x="228" y="273" font-size="14" font-weight="700" fill="#172c3e" text-anchor="middle">1-Wire</text>
+    <rect x="180" y="283" width="96" height="35" rx="5" fill="#eaf8f3" stroke="#6ba898"/>
+    <path d="M212 284 V317" fill="none" stroke="#6ba898" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M244 284 V317" fill="none" stroke="#6ba898" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="196" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">G</text>
+    <text x="228" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">1W</text>
+    <text x="260" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">5V</text>
+    <text x="368" y="273" font-size="14" font-weight="700" fill="#172c3e" text-anchor="middle">Analog inputs</text>
+    <rect x="288" y="283" width="160" height="35" rx="5" fill="#f4effa" stroke="#a790bd"/>
+    <path d="M320 284 V317" fill="none" stroke="#a790bd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M352 284 V317" fill="none" stroke="#a790bd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M384 284 V317" fill="none" stroke="#a790bd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M416 284 V317" fill="none" stroke="#a790bd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="304" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">1</text>
+    <text x="336" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">2</text>
+    <text x="368" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">3</text>
+    <text x="400" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">4</text>
+    <text x="432" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">G</text>
+    <text x="504" y="273" font-size="14" font-weight="700" fill="#172c3e" text-anchor="middle">RS-485</text>
+    <rect x="472" y="283" width="64" height="35" rx="5" fill="#edf5fd" stroke="#759bbf"/>
+    <path d="M504 284 V317" fill="none" stroke="#759bbf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="488" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">A</text>
+    <text x="520" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">B</text>
+    <text x="708" y="273" font-size="14" font-weight="700" fill="#172c3e" text-anchor="middle">Digital inputs</text>
+    <rect x="548" y="283" width="320" height="35" rx="5" fill="#f1f6f8" stroke="#92a9b6"/>
+    <path d="M580 284 V317" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M612 284 V317" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M644 284 V317" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M676 284 V317" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M708 284 V317" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M740 284 V317" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M772 284 V317" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M804 284 V317" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M836 284 V317" fill="none" stroke="#92a9b6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="564" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">1</text>
+    <text x="596" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">2</text>
+    <text x="628" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">3</text>
+    <text x="660" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">4</text>
+    <text x="692" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">5</text>
+    <text x="724" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">6</text>
+    <text x="756" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">7</text>
+    <text x="788" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">8</text>
+    <text x="820" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">iG</text>
+    <text x="852" y="306" font-size="13.5" font-weight="700" fill="#172c3e" text-anchor="middle">COM</text>
+  </g>
+</svg>

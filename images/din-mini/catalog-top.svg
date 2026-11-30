@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="1100" viewBox="0 0 440 1100" role="img" aria-labelledby="title">
+  <title id="title">SLS DIN Mini — вид сверху</title>
+  <defs>
+    <g id="terminal-screw">
+      <circle r="19" fill="#d7d7d7" stroke="#0e1611" stroke-width="1.5"/>
+      <path d="M-16-10a19 19 0 0 1 6-6l26 26a19 19 0 0 1-6 6z" fill="#a6a6a6" stroke="#666" stroke-width=".7"/>
+    </g>
+    <g id="push-button">
+      <path d="M-20-13h8m24 0h8m-40 26h8m24 0h8" stroke="#c8b487" stroke-width="5"/>
+      <rect x="-16" y="-16" width="32" height="32" rx="3" fill="#b2aa94" stroke="#6a6454" stroke-width="1.4"/>
+      <circle r="9.5" fill="#232323" stroke="#62605b" stroke-width="1.2"/>
+    </g>
+  </defs>
+
+  <g id="enclosure" stroke="#0d0d0d" stroke-width="3">
+    <path d="M178 1039h84v48a6 6 0 0 1-6 6h-72a6 6 0 0 1-6-6z M194 1058v20h52v-20z" fill="#2a2a2a" fill-rule="evenodd"/>
+    <rect x="12" y="10" width="416" height="1055" rx="5" fill="#252525"/>
+    <rect x="29" y="27" width="382" height="132" rx="3" fill="#192c1e"/>
+  </g>
+
+  <g id="terminal-block">
+    <g id="power-terminals">
+      <rect x="42" y="39" width="86" height="111" rx="2" fill="#00b353" stroke="#091c0f" stroke-width="2"/>
+      <path d="M44 43h82v20H44z" fill="#00bd57"/>
+      <path d="M43 66h84" fill="none" stroke="#0e6933" stroke-width="1.5"/>
+      <use href="#terminal-screw" transform="translate(64.25 107) scale(.82)"/>
+      <use href="#terminal-screw" transform="translate(108.75 107) scale(.82)"/>
+    </g>
+    <g id="module-terminals">
+      <rect x="134" y="39" width="264" height="111" rx="2" fill="#00b353" stroke="#091c0f" stroke-width="2"/>
+      <path d="M136 43h260v20H136z" fill="#00bd57"/>
+      <path d="M135 66h262" fill="none" stroke="#0e6933" stroke-width="1.5"/>
+      <use href="#terminal-screw" transform="translate(153.25 107) scale(.82)"/>
+      <use href="#terminal-screw" transform="translate(197.75 107) scale(.82)"/>
+      <use href="#terminal-screw" transform="translate(242.25 107) scale(.82)"/>
+      <use href="#terminal-screw" transform="translate(286.75 107) scale(.82)"/>
+      <use href="#terminal-screw" transform="translate(331.25 107) scale(.82)"/>
+      <use href="#terminal-screw" transform="translate(375.75 107) scale(.82)"/>
+    </g>
+  </g>
+
+  <g id="cover" stroke="#0d0d0d">
+    <path d="M13 158h414v120H13z" fill="#2e2e2e" stroke-width="2.5"/>
+    <rect x="184" y="162" width="72" height="13" rx="2" fill="#101010" stroke-width="1.4"/>
+    <path d="M14 796h412v101H14z" fill="#2e2e2e" stroke-width="2.5"/>
+    <rect x="184" y="835" width="72" height="19" rx="2" fill="#101010" stroke-width="1.4"/>
+    <rect x="20" y="244" width="400" height="554" rx="6" fill="#303030" stroke-width="3"/>
+    <rect x="33" y="257" width="374" height="528" rx="4" fill="#1c1c1c" stroke-width="1.7"/>
+    <rect x="45" y="269" width="350" height="504" rx="14" fill="#242424" stroke-width="1.5"/>
+    <path d="M28 503h9v54h-9z M403 503h9v54h-9z" fill="#0b0b0b" stroke-width=".7"/>
+  </g>
+
+  <g id="terminal-label" aria-label="DC Power V+ G. Module 1 2 3 4 5 6">
+    <rect x="24" y="177" width="392" height="64" rx="4" fill="#f8f9f6"/>
+    <path d="M24 209h62.5v32H28a4 4 0 0 1-4-4z" fill="#cf6259"/>
+    <path d="M24 209h392M131 177v64M86.5 209v32M175.5 209v32M220 209v32M264.5 209v32M309 209v32M353.5 209v32"
+          fill="none" stroke="#252525" stroke-width="1.15"/>
+    <rect x="24" y="177" width="392" height="64" rx="4" fill="none" stroke="#202020" stroke-width="1.4"/>
+    <g fill="#171917" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="middle">
+      <text x="86.5" y="200" font-size="16">DC Power</text>
+      <text x="264.5" y="202" font-size="21">Module</text>
+      <g font-size="20">
+        <text x="64.25" y="230">V+</text>
+        <text x="108.75" y="230">G</text>
+        <text x="153.25" y="230">1</text>
+        <text x="197.75" y="230">2</text>
+        <text x="242.25" y="230">3</text>
+        <text x="286.75" y="230">4</text>
+        <text x="331.25" y="230">5</text>
+        <text x="375.75" y="230">6</text>
+      </g>
+    </g>
+  </g>
+
+  <g id="face-label" fill="#f7faf7" font-family="Arial, Helvetica, sans-serif">
+    <g id="sls-logo" transform="translate(80 326) scale(.99)">
+      <path d="M54.667 83.333 L65.333 83.333 L74.667 83.333 L83.333 83.333 L83.333 74.667 L100 74.667 L100 65.333 L83.333 65.333 L83.333 54.667 L100 54.667 L100 45.333 L83.333 45.333 L83.333 34.667 L100 34.667 L100 25.333 L83.333 25.333 L83.333 16.667 L74.667 16.667 L74.667 0 L65.333 0 L65.333 16.667 L54.667 16.667 L54.667 0 L45.333 0 L45.333 16.667 L34.667 16.667 L34.667 0 L25.333 0 L25.333 16.667 L16.667 16.667 L16.667 25.333 L0 25.333 L0 34.667 L16.667 34.667 L16.667 45.333 L0 45.333 L0 54.667 L16.667 54.667 L16.667 65.333 L0 65.333 L0 74.667 L16.667 74.667 L16.667 83.333 L25.333 83.333 L25.333 100 L34.667 100 L34.667 83.333 L45.333 83.333 L54.667 83.333 Z M54.667 83.333 L45.333 83.333 L45.333 100 L54.667 100 L54.667 83.333 Z M74.667 83.333 L65.333 83.333 L65.333 100 L74.667 100 L74.667 83.333 Z M26.667 73.333 L26.667 26.667 L73.333 26.667 L73.333 73.333 L26.667 73.333 Z" fill="#f7faf7" fill-rule="evenodd" />
+      <path d="M58.5 50 L58.5 40 L41.5 33.333 L41.5 26.667" fill="none" stroke="#f7faf7" stroke-width="2.646" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M58.5 73.333 L58.5 66.667 L41.5 60 L41.5 50" fill="none" stroke="#f7faf7" stroke-width="2.646" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="58.5" cy="50" r="5" fill="#f7faf7" />
+      <circle cx="41.5" cy="50" r="5" fill="#f7faf7" />
+    </g>
+    <text x="188" y="415" font-size="99" font-weight="700">SLS</text>
+    <text x="220" y="515" font-size="69" font-weight="700" text-anchor="middle">DIN Mini</text>
+    <g id="product-qr" aria-label="QR-код slsys.io" transform="translate(83 600) scale(1.06) translate(-985 -574)">
+      <path d="M985 574h28v4h-28zM1017 574h8v4h-8zM1029 574h4v4h-4zM1041 574h28v4h-28zM985 578h4v4h-4zM1009 578h4v4h-4zM1017 578h8v4h-8zM1029 578h4v4h-4zM1041 578h4v4h-4zM1065 578h4v4h-4zM985 582h4v4h-4zM993 582h12v4h-12zM1009 582h4v4h-4zM1017 582h12v4h-12zM1033 582h4v4h-4zM1041 582h4v4h-4zM1049 582h12v4h-12zM1065 582h4v4h-4zM985 586h4v4h-4zM993 586h12v4h-12zM1009 586h4v4h-4zM1021 586h12v4h-12zM1041 586h4v4h-4zM1049 586h12v4h-12zM1065 586h4v4h-4zM985 590h4v4h-4zM993 590h12v4h-12zM1009 590h4v4h-4zM1017 590h8v4h-8zM1033 590h4v4h-4zM1041 590h4v4h-4zM1049 590h12v4h-12zM1065 590h4v4h-4zM985 594h4v4h-4zM1009 594h4v4h-4zM1025 594h12v4h-12zM1041 594h4v4h-4zM1065 594h4v4h-4zM985 598h28v4h-28zM1017 598h4v4h-4zM1025 598h4v4h-4zM1033 598h4v4h-4zM1041 598h28v4h-28zM1025 602h12v4h-12zM985 606h4v4h-4zM997 606h32v4h-32zM1033 606h8v4h-8zM1049 606h4v4h-4zM1057 606h12v4h-12zM997 610h8v4h-8zM1033 610h8v4h-8zM1053 610h4v4h-4zM985 614h8v4h-8zM997 614h16v4h-16zM1021 614h8v4h-8zM1037 614h4v4h-4zM1053 614h16v4h-16zM989 618h8v4h-8zM1005 618h4v4h-4zM1025 618h8v4h-8zM1045 618h8v4h-8zM1057 618h12v4h-12zM985 622h8v4h-8zM997 622h4v4h-4zM1005 622h12v4h-12zM1021 622h4v4h-4zM1037 622h12v4h-12zM1061 622h8v4h-8zM1017 626h8v4h-8zM1029 626h8v4h-8zM1049 626h4v4h-4zM1057 626h4v4h-4zM985 630h28v4h-28zM1017 630h4v4h-4zM1033 630h12v4h-12zM1049 630h8v4h-8zM985 634h4v4h-4zM1009 634h4v4h-4zM1017 634h24v4h-24zM1053 634h8v4h-8zM1065 634h4v4h-4zM985 638h4v4h-4zM993 638h12v4h-12zM1009 638h4v4h-4zM1017 638h20v4h-20zM1041 638h4v4h-4zM1049 638h4v4h-4zM985 642h4v4h-4zM993 642h12v4h-12zM1009 642h4v4h-4zM1017 642h8v4h-8zM1029 642h8v4h-8zM1053 642h4v4h-4zM985 646h4v4h-4zM993 646h12v4h-12zM1009 646h4v4h-4zM1041 646h12v4h-12zM1057 646h12v4h-12zM985 650h4v4h-4zM1009 650h4v4h-4zM1021 650h8v4h-8zM1037 650h32v4h-32zM985 654h28v4h-28zM1017 654h8v4h-8zM1029 654h4v4h-4zM1045 654h12v4h-12z" shape-rendering="crispEdges"/>
+    </g>
+    <text x="193" y="635" font-size="34">made in<tspan x="193" dy="43">Russia</tspan></text>
+  </g>
+
+  <g id="sd-card-and-controls">
+    <rect x="30" y="906" width="380" height="142" rx="4" fill="#141817" stroke="#101010" stroke-width="2"/>
+    <rect x="47" y="914" width="346" height="124" rx="4" fill="#1d211e" stroke="#4a4c46" stroke-width="1.2"/>
+    <path d="M126 912h185v109l-10 8H140l-14-8z" fill="#716750" stroke="#111" stroke-width="2"/>
+    <path d="M132 916h173v98l-9 8H145l-13-8z" fill="#b0a382" stroke="#5a523e" stroke-width="1.3"/>
+    <path d="M138 919h161m-159 96h151" stroke="#d2c4a1" stroke-width="1.2"/>
+    <path d="M301 965h-10v-9h-8v21l8 8v22h10" fill="#746b55" stroke="#4a4334" stroke-width="1"/>
+    <rect x="66" y="938" width="40" height="18" rx="2" fill="#a09a84" stroke="#b5ac96" stroke-width="1.3"/>
+    <rect x="76" y="942" width="20" height="10" rx="1" fill="#d4c192"/>
+    <rect x="336" y="927" width="36" height="33" rx="2" fill="#d4c9a9" stroke="#887d60" stroke-width="1.2"/>
+    <circle cx="354" cy="943.5" r="10" fill="#e6d7af" stroke="#b5a478" stroke-width="1.2"/>
+    <use href="#push-button" x="86" y="1007"/>
+    <use href="#push-button" x="354" y="1007"/>
+    <g fill="#c2c5bc" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle">
+      <text x="86" y="932">POWER</text>
+      <text x="86" y="982">RESET</text>
+    </g>
+  </g>
+</svg>

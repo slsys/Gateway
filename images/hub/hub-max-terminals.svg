@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="278" viewBox="0 0 900 278" role="img" aria-labelledby="title">
+  <title id="title">Маркировка клеммника Hub Max</title>
+  <defs>
+    <clipPath id="label-corners">
+      <rect x="36" y="25" width="828" height="91" rx="9"/>
+    </clipPath>
+    <g id="terminal">
+      <circle r="23" fill="#155031" stroke="#124629" stroke-width="2"/>
+      <circle r="18.5" fill="#d0d4cf" stroke="#25322c" stroke-width="1.3"/>
+      <path d="M-15.5-10a18.5 18.5 0 0 1 5.5-5.5l25.5 25.5a18.5 18.5 0 0 1-5.5 5.5z"
+            fill="#8c918b" stroke="#5c635e" stroke-width=".9"/>
+      <rect x="-22" y="54" width="44" height="25" rx="2" fill="#0e3e24" stroke="#115832" stroke-width="2"/>
+      <path d="M-19 57h38v4h-38z" fill="#174d2d"/>
+    </g>
+  </defs>
+
+  <rect x="12" y="10" width="876" height="258" rx="14" fill="#292c29" stroke="#161a17" stroke-width="3"/>
+  <g id="terminal-marking">
+    <g clip-path="url(#label-corners)">
+      <rect x="36" y="25" width="828" height="91" fill="#fafbf8"/>
+      <rect x="36" y="70" width="92" height="46" fill="#59ad93"/>
+      <rect x="128" y="70" width="92" height="46" fill="#94c9e8"/>
+      <rect x="220" y="70" width="92" height="46" fill="#db6c68"/>
+      <rect x="312" y="70" width="92" height="46" fill="#c1c3bc"/>
+      <rect x="404" y="70" width="92" height="46" fill="#fafbf8"/>
+      <rect x="496" y="70" width="92" height="46" fill="#3899d7"/>
+      <rect x="588" y="70" width="92" height="46" fill="#f4d943"/>
+      <rect x="680" y="70" width="92" height="46" fill="#fafbf8"/>
+      <rect x="772" y="70" width="92" height="46" fill="#db6c68"/>
+    </g>
+    <rect x="36" y="25" width="828" height="91" rx="9" fill="none" stroke="#151915" stroke-width="2"/>
+    <path d="M36 70h828M220 25v91M496 25v91M680 25v91" fill="none" stroke="#171b18" stroke-width="2.2"/>
+    <g fill="#151b17" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="middle">
+      <g id="group-labels" font-size="31">
+        <text x="128" y="56">Module</text>
+        <text x="358" y="56">1-Wire</text>
+        <text x="588" y="56">CAN</text>
+        <text x="772" y="56" font-size="29">DC Power</text>
+      </g>
+      <g id="pin-labels" font-size="32">
+        <text x="82" y="104">A</text>
+        <text x="174" y="104">B</text>
+        <text x="266" y="104">5V</text>
+        <text x="358" y="104">1W</text>
+        <text x="450" y="104">G</text>
+        <text x="542" y="104">L</text>
+        <text x="634" y="104">H</text>
+        <text x="726" y="104">G</text>
+        <text x="818" y="104">V+</text>
+      </g>
+    </g>
+  </g>
+
+  <g id="terminal-block">
+    <rect x="36" y="129" width="828" height="124" rx="6" fill="#227a43" stroke="#0c2b19" stroke-width="2"/>
+    <path d="M43 131h814a5 5 0 0 1 5 5v63H38v-63a5 5 0 0 1 5-5z" fill="#32985a"/>
+    <path d="M42 137h816" fill="none" stroke="#57a977" stroke-width="2"/>
+    <path d="M38 199h824M42 248h816" fill="none" stroke="#145533" stroke-width="2"/>
+    <use href="#terminal" transform="translate(82 167)"/>
+    <use href="#terminal" transform="translate(174 167)"/>
+    <use href="#terminal" transform="translate(266 167)"/>
+    <use href="#terminal" transform="translate(358 167)"/>
+    <use href="#terminal" transform="translate(450 167)"/>
+    <use href="#terminal" transform="translate(542 167)"/>
+    <use href="#terminal" transform="translate(634 167)"/>
+    <use href="#terminal" transform="translate(726 167)"/>
+    <use href="#terminal" transform="translate(818 167)"/>
+  </g>
+</svg>

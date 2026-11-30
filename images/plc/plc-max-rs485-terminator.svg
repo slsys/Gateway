@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="300" viewBox="0 0 680 300" role="img" aria-labelledby="title description">
+<title id="title">Переключатель терминатора RS-485 на DIN PLC Max</title>
+<desc id="description">Над клеммами A и B расположен переключатель SW1. В правом положении ON подключается встроенный терминатор 120 Ом между A и B.</desc>
+<defs><linearGradient id="case-plastic" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#404744"/><stop offset="32%" stop-color="#303633"/><stop offset="100%" stop-color="#242a27"/></linearGradient>
+<linearGradient id="face-bevel" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#666e68"/><stop offset="17%" stop-color="#414944"/><stop offset="88%" stop-color="#343b37"/><stop offset="100%" stop-color="#2b312e"/></linearGradient>
+<linearGradient id="face-plate" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#2a2d2c"/><stop offset="100%" stop-color="#232625"/></linearGradient>
+<linearGradient id="terminal-plastic" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#28975b"/><stop offset="40%" stop-color="#1f854a"/><stop offset="100%" stop-color="#146b3b"/></linearGradient>
+<linearGradient id="terminal-seat" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#0d2518"/><stop offset="100%" stop-color="#214935"/></linearGradient>
+<linearGradient id="screw-metal" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#dfe6e0"/><stop offset="51%" stop-color="#c4cdc5"/><stop offset="100%" stop-color="#a3aea5"/></linearGradient>
+<linearGradient id="indicator-lens" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="#e1e9df"/><stop offset="100%" stop-color="#adbab1"/></linearGradient><linearGradient id="pcb" x2="0%" y2="100%"><stop stop-color="#3b4943"/><stop offset="1" stop-color="#262f2b"/></linearGradient>
+<linearGradient id="probe-metal"><stop stop-color="#858f8b"/><stop offset=".40" stop-color="#e4eae7"/><stop offset=".66" stop-color="#becbc5"/><stop offset="1" stop-color="#7e8a84"/></linearGradient></defs>
+<rect x="0.75" y="0.75" width="678.5" height="298.5" rx="14" fill="#fff" stroke="#ccd9d3" stroke-width="1"/>
+<g font-family="Arial, Liberation Sans, sans-serif"><rect x="20" y="20" width="364" height="260" rx="10" fill="url(#pcb)" stroke="#52635a" stroke-width="1"/>
+<text x="60" y="81" fill="#fff" font-size="24" font-weight="700" text-anchor="start">SW1</text>
+<rect x="55" y="93" width="243" height="47" rx="5" fill="#afbcaa" stroke="none" stroke-width="1"/>
+<rect x="57" y="102" width="25" height="29" rx="2" fill="#baab81" stroke="none" stroke-width="1"/>
+<rect x="274" y="102" width="22" height="29" rx="2" fill="#baab81" stroke="none" stroke-width="1"/>
+<rect x="79" y="96" width="199" height="41" rx="5" fill="#222a26" stroke="#90a394" stroke-width="1.5"/>
+<rect x="105" y="104" width="146" height="25" rx="3.5" fill="#111b15" stroke="#53695a" stroke-width="1.4"/>
+<rect x="224" y="106" width="23" height="21" rx="2" fill="#ecede1" stroke="#9dab9f" stroke-width="1.4"/>
+<path d="M130 116H208m-9 -7 9 7 -9 7" fill="none" stroke="#c7ded0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="314" y="125" fill="#e5f3e9" font-size="22" font-weight="700" text-anchor="start">ON</text>
+<g><rect x="52" y="145" width="240" height="104" rx="2.2" fill="url(#terminal-plastic)" stroke="#15472d" stroke-width="1.6"/>
+<path d="M54 147H290" fill="none" stroke="#84bd86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M62 157H162V211h-12v13h12V238H62V224h12v-13h-12Z" fill="#113322" stroke="#225635" stroke-width="1.9"/>
+<path d="M64 213h8v9h-8" fill="none" stroke="#66b878" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160 213h-8v9h8" fill="none" stroke="#66b878" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="95" y="177" width="34" height="31" rx="2" fill="#245437" stroke="#3d704b" stroke-width="1.4"/>
+<rect x="106.5" y="186" width="11" height="11" rx="1.4" fill="#c4c9b7" stroke="#297f4b" stroke-width="1.4"/>
+<text x="112" y="273" fill="#f0f4ed" font-size="17" font-weight="700" text-anchor="middle">A</text>
+<path d="M182 157H282V211h-12v13h12V238H182V224h12v-13h-12Z" fill="#113322" stroke="#225635" stroke-width="1.9"/>
+<path d="M184 213h8v9h-8" fill="none" stroke="#66b878" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M280 213h-8v9h8" fill="none" stroke="#66b878" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="215" y="177" width="34" height="31" rx="2" fill="#245437" stroke="#3d704b" stroke-width="1.4"/>
+<rect x="226.5" y="186" width="11" height="11" rx="1.4" fill="#c4c9b7" stroke="#297f4b" stroke-width="1.4"/>
+<text x="232" y="273" fill="#f0f4ed" font-size="17" font-weight="700" text-anchor="middle">B</text></g>
+<g transform="translate(-80 0)">
+<rect x="481" y="20" width="259" height="260" rx="10" fill="#f5f8f5" stroke="#afc0b7" stroke-width="1"/>
+<text x="610" y="60" fill="#253530" font-size="22" font-weight="700" text-anchor="middle">Терминатор 120 Ом</text>
+<path d="M512 172H594M664 172H710" fill="none" stroke="#275a76" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="545" cy="172" r="3.5" fill="#fff" stroke="#275a76" stroke-width="2"/>
+<circle cx="576" cy="172" r="3.5" fill="#fff" stroke="#275a76" stroke-width="2"/>
+<path d="M545 172h31" fill="none" stroke="#275a76" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="511" cy="172" r="4.3" fill="#275a76" stroke="none" stroke-width="1"/>
+<circle cx="710" cy="172" r="4.3" fill="#275a76" stroke="none" stroke-width="1"/>
+<g transform="translate(629 172) rotate(0)"><rect x="-24" y="-10" width="48" height="20" rx="2" fill="#fff" stroke="#275a76" stroke-width="2"/>
+<path d="M-35 0h11M24 0h11" fill="none" stroke="#275a76" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="560" y="137" fill="#253530" font-size="16" font-weight="700" text-anchor="middle">SW1 · ON</text>
+<text x="511" y="206" fill="#253530" font-size="17" font-weight="700" text-anchor="middle">A</text>
+<text x="710" y="206" fill="#253530" font-size="17" font-weight="700" text-anchor="middle">B</text></g>
+</g>
+</svg>
