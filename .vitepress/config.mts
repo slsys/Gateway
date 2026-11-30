@@ -186,6 +186,7 @@ export default defineConfig({
         },        
         nav: [
           { text: 'Домашняя', link: '/' },
+          { text: 'Контроллеры', link: '/controllers' },
           { text: 'Документация', link: '/basic' },
           { text: 'Устройства', link: '/supported_devices' },
           { text: 'Команда', link: '/team' },
