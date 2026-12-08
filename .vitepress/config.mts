@@ -244,7 +244,7 @@ export default defineConfig({
               {
                 text: 'MQTT',
                 items: [
-                  { text: 'Структура сообщений (z2m)', link: 'https://www.zigbee2mqtt.io/information/mqtt_topics_and_message_structure.html' },
+                  { text: 'Структура сообщений', link: 'https://www.zigbee2mqtt.io/information/mqtt_topics_and_message_structure.html' },
                   { text: 'Дополнительные комнады', link: '/slscommand' },
                 ]
               }, 
@@ -254,12 +254,12 @@ export default defineConfig({
             text: 'Оборудование',
             items: [
               { text: 'Контроллеры', link: '/controllers' },
-              { text: 'Обновление координатора', link: '/update_coordinator' },
+              { text: 'Ввод-вывод', link: '/io' },
               { text: 'KNX', link: '/knx' },
               { text: '1-wire', link: '/1wire' },
-              { text: 'ModBus', link: '/modbus' },
+              { text: 'Modbus', link: '/modbus' },
               { text: 'OpenTherm', link: '/ot_boiler_compatibility' },
-              
+              { text: 'Обновление координатора', link: '/update_coordinator' },              
             ]
           },
           {
